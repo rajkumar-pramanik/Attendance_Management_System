@@ -1,9 +1,7 @@
 ﻿
 using System;
-using System.Web;
-using System.Web.UI;
-using System.Web.UI.WebControls;
-using AttendanceSystem.Entities;
+using AttendanceSystem.BL;
+using AttendanceSystem.Entity;
 
 namespace AttendanceSystem
 {

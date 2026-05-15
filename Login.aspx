@@ -52,14 +52,6 @@
 
 
 
-
-
-
-
-
-<!-- ২. পাসওয়ার্ড ফিল্ডের ডিজাইনটি এভাবে পরিবর্তন করুন -->
-
-
 <script>
     function togglePasswordVisibility() {
         var passwordField = document.getElementById('<%= txtPassword.ClientID %>');
@@ -67,13 +59,11 @@
         
         if (passwordField.type === "password") {
             passwordField.type = "text";
-            // আইকন পরিবর্তন করে 'চোখ বন্ধ' (eye-slash) করে দেওয়া
             eyeIcon.classList.remove("fa-eye");
             eyeIcon.classList.add("fa-eye-slash");
         } else {
             passwordField.type = "password";
-            // আইকন আবার আগের মতো করে দেওয়া
-            eyeIcon.classList.remove("fa-eye-slash");
+                            eyeIcon.classList.remove("fa-eye-slash");
             eyeIcon.classList.add("fa-eye");
         }
     }
